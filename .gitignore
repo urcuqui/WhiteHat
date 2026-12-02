@@ -23,6 +23,8 @@ build/
 # ─── Virtual environments ─────────────────────────────────
 venv/
 .venv/
+.venv
+.venv.*
 env/
 
 # ─── ML / Model weights ───────────────────────────────────
